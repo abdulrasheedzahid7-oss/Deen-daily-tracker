@@ -1,10 +1,10 @@
 {
-  "name": "روزانہ دینی معمول — 4.3",
+  "name": "روزانہ دینی معمول — 4.4",
   "short_name": "دینی معمول",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f2f5f8",
-  "theme_color": "#172b4d",
+  "background_color": "#f5f7f5",
+  "theme_color": "#17634d",
   "lang": "ur",
   "dir": "rtl",
   "icons": [
